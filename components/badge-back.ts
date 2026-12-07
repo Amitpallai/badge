@@ -54,7 +54,7 @@ const DESIGN_H = 558;
 const CARD_W = 1024; // on the 1024-wide side
 const S = CARD_W / DESIGN_W;
 const CARD_X = (SIDE_W - CARD_W);
-const CARD_Y = 0.011 * SIDE_H; // the clip's hook covers the top 12 %: stay below it
+const CARD_Y = 0.03* SIDE_H; // the clip's hook covers the top 12 %: stay below it
 
 const CREAM = "#f1f0ec";
 const GREY = "#8a8a8e";
