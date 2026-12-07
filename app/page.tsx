@@ -42,8 +42,8 @@ if (typeof window !== "undefined") {
 export default function Register() {
   const votes = useVotes();
   return (
-    <div className="relative h-screen w-full bg-white">
-      <div className="flex h-screen w-full ">
+    <div className="relative h-screen w-full oklch(20.5% 0 none)">
+      <div className="flex h-screen w-full bg-[#080B0E] ">
         <Canvas
           camera={{ position: [0, 0, 13], fov: 25 }}
           // keeps texture colors true; the default ACES washed out the card photo
